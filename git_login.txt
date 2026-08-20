@@ -1,1 +1,125 @@
+Clone and login di jupyter lab python
+1. Buat folder baru (ex: data_science)
+2. Open foldernya di git bash
+3. Clone url GitHub
+git clone https://github.com/boedybios/pandas_tricks.git
+4. Open jupyter lab
+py -m jupyter lab
+
+
+Open jupyter lab dari anaconda prompt
+1. cd /d "E:\Documents\JASON1\data science"
+2. jupyter lab
+
+Cara putus hubungan remote
+git remote remove origin
+
+
+Git remote in case buat dulu repo GitHubnya
+1. Buat repo di GitHub (pake readme)
+
+2. Git clone
+git clone https://github.com/JasonVanBaskerville/Belajar_Python_Pandas.git
+ls
+cd Belajar_Python_Pandas
+git remote -v
+git status
+
+3. Git graph
+alias graph="git log --all --decorate --oneline --graph"
+graph
+
+4. Update file kodingan (jupyter lab/vscode/dll)
+
+5. Add, Commit, Push
+git status
+git add.
+git commit -m "Menambahkan prefix suffix pada kolom"
+git push
+
+6. Selesai, cek GitHub dan keluar folder git local
+cd ..
+
+
+
+Git remote in case git local dulu baru push GitHub
+1. Keluar folder
+cd ..
+
+2. Buat folder baru di local
+mkdir wpu-git-test-2
+
+3. Masuk folder baru
+cd wpu-git-test-2
+
+4. Git init
+git init
+
+5. Buat file kodingan (jupyter lab/vscode/dll)
+
+6. Git add, commit
 git add .
+git commit -m "Menambahkan file index.php"
+graph
+
+7. Jika mau update kodingan (jupyter lab/vscode/dll)
+
+8. Commit update
+git commit -am "Menambahkan paragraph"
+
+9. Buat repo GitHub baru (tanpa readme)
+
+10. Git remote and push
+git remote add origin https://github.com/webprogrammingunpas/wpu-git-test-2.git
+git remote
+git remote -v
+git push -u origin master
+
+11. Jika mau update kodingan (jupyter lab/vscode/dll)
+
+12. Commit perubahan dan push ke remote lagi
+git commit -am "Menambahkan list"
+git push
+
+
+
+
+Git remote in case perubahan local dan remote barengan
+1. File kodingan local berubah (jupyter lab/vscode/dll)
+git add.
+git commit -m "Menambahakn file css"
+
+2. File kodingan GitHub berubah (langsung di GitHub)
+
+3. Gabisa push (rejected)
+git push
+
+4. Git status
+git status
+
+5. Git fetch (untuk cek commit di remote sudah sampai mana)
+git fetch
+git status
+
+6. Saling buat cabang
+graph
+
+7. Git pull (ambil kodingan di GitHub, kita bawa ke local)
+git pull
+
+8. Resolve kodingan yg tabrakan (jupyter lab/vscode/dll)
+
+9. Git add and commit
+git add
+git commit -m "Mengubah isi file style.css"
+git status
+
+10. Git push
+git push
+
+11. Selesai
+
+
+
+
+
